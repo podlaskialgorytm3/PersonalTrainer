@@ -1,0 +1,43 @@
+model,nr,od_s,do_s,lokiec_dol,lokiec_gora,linia_ciala_max,biodro_min,kolano_min,glowa_min,uwagi
+MediaPipe Full,1,7.0,10.1,45.6,170.7,-15.7,158.5,168.4,146.2,biodra w gorze
+MediaPipe Full,2,10.1,12.1,45.2,169.4,12.9,169.9,167.8,150.9,biodra opadaja
+MediaPipe Full,3,12.1,13.6,42.3,167.4,13.0,169.9,168.0,152.5,biodra opadaja
+MediaPipe Full,4,13.6,15.2,43.9,170.8,12.8,170.0,167.3,156.2,biodra opadaja
+MediaPipe Full,5,15.2,16.8,41.6,167.6,14.6,168.2,169.1,155.3,biodra opadaja
+MediaPipe Full,6,16.8,18.7,59.1,171.0,13.2,169.0,171.8,137.4,biodra opadaja
+MediaPipe Full,7,18.8,20.4,44.6,167.5,9.0,174.4,169.7,140.8,ok
+MediaPipe Full,8,20.4,21.9,44.4,157.8,12.5,170.9,167.8,152.0,biodra opadaja
+MediaPipe Full,9,21.9,23.4,53.1,160.6,12.0,169.1,172.3,148.2,biodra opadaja
+MediaPipe Full,10,23.5,25.8,61.3,167.9,-23.6,152.4,163.0,146.9,biodra w gorze
+MediaPipe Full,11,25.8,27.1,57.3,162.2,28.9,155.9,169.4,165.9,biodra opadaja
+MediaPipe Heavy,1,7.0,10.0,48.4,172.8,-15.3,158.4,168.0,147.3,biodra w gorze
+MediaPipe Heavy,2,10.1,12.0,47.3,175.4,10.8,172.2,170.7,154.6,biodra opadaja
+MediaPipe Heavy,3,12.1,13.6,42.7,172.8,13.0,171.2,171.4,156.7,biodra opadaja
+MediaPipe Heavy,4,13.6,15.2,42.8,177.0,13.0,171.2,170.6,158.0,biodra opadaja
+MediaPipe Heavy,5,15.2,16.8,43.2,173.4,13.8,170.2,171.8,157.4,biodra opadaja
+MediaPipe Heavy,6,16.8,18.7,56.5,176.9,13.3,170.8,171.9,135.1,biodra opadaja
+MediaPipe Heavy,7,18.8,20.4,42.6,172.1,8.8,173.1,170.7,139.8,ok
+MediaPipe Heavy,8,20.4,21.9,46.7,160.5,11.0,172.3,169.3,153.1,biodra opadaja
+MediaPipe Heavy,9,21.9,23.4,56.0,168.1,11.4,171.1,171.7,146.2,biodra opadaja
+MediaPipe Heavy,10,23.4,25.8,59.5,174.7,-25.2,150.7,166.8,145.5,biodra w gorze
+MediaPipe Heavy,11,25.8,27.0,58.0,165.6,27.4,156.6,170.0,166.6,biodra opadaja
+RTMPose Lightweight,1,7.0,10.0,66.4,179.8,14.5,158.8,163.1,148.0,biodra opadaja
+RTMPose Lightweight,2,10.0,12.0,69.0,178.4,14.5,169.3,163.1,150.1,biodra opadaja
+RTMPose Lightweight,3,12.0,13.5,64.7,178.9,14.9,168.6,162.1,151.4,biodra opadaja
+RTMPose Lightweight,4,13.5,15.1,65.3,179.9,15.1,170.0,161.7,151.6,biodra opadaja
+RTMPose Lightweight,5,15.1,16.7,57.3,179.6,14.9,168.7,163.0,154.3,biodra opadaja
+RTMPose Lightweight,6,16.7,18.5,87.0,178.8,15.6,168.8,169.6,143.7,biodra opadaja
+RTMPose Lightweight,7,18.6,20.1,76.0,176.2,12.0,170.9,168.7,149.0,biodra opadaja
+RTMPose Lightweight,8,20.2,21.6,64.9,170.8,13.6,169.7,164.0,149.7,biodra opadaja
+RTMPose Lightweight,9,21.6,23.2,85.2,173.9,13.6,168.9,167.1,152.3,biodra opadaja
+YOLO11x-Pose (GPU),1,7.0,10.1,65.4,154.4,-13.5,152.7,155.3,152.0,"biodra w gorze, ugiete kolana"
+YOLO11x-Pose (GPU),2,10.1,12.1,69.6,160.2,8.5,172.2,158.2,154.2,ugiete kolana
+YOLO11x-Pose (GPU),3,12.1,13.6,66.2,157.8,8.7,173.0,160.0,152.8,ugiete kolana
+YOLO11x-Pose (GPU),4,13.6,15.2,64.1,161.0,7.1,170.2,157.4,152.7,ugiete kolana
+YOLO11x-Pose (GPU),5,15.2,16.8,69.5,159.2,9.8,164.5,150.2,153.6,ugiete kolana
+YOLO11x-Pose (GPU),6,16.8,18.8,81.3,158.6,-6.3,165.7,160.1,149.5,ok
+YOLO11x-Pose (GPU),7,18.8,20.4,73.7,153.1,4.8,169.5,160.0,146.2,ugiete kolana
+YOLO11x-Pose (GPU),8,20.5,21.9,77.7,150.1,8.1,170.1,157.5,154.5,ugiete kolana
+YOLO11x-Pose (GPU),9,21.9,23.5,75.2,151.3,6.4,168.9,157.8,157.4,ugiete kolana
+YOLO11x-Pose (GPU),10,23.5,25.8,87.2,154.8,-24.4,142.5,154.6,149.7,"biodra w gorze, ugiete kolana"
+YOLO11x-Pose (GPU),11,25.8,27.1,83.5,155.3,15.4,163.4,150.8,159.6,"biodra opadaja, ugiete kolana"

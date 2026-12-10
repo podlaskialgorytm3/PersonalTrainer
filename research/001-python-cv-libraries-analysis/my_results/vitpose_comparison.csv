@@ -1,0 +1,21 @@
+nagranie,model,shoulder_%,elbow_%,elbow_p95_%,wrist_%,hip_%,knee_%,ankle_%,kat_lokcia_roznica_st,powt_recznie,powt_vitpose
+push_up,MediaPipe Full,12.3,8.4,13.8,7.5,7.6,6.1,2.8,14.5,11,11
+push_up,MediaPipe Heavy,9.9,6.0,9.0,6.9,5.6,9.1,7.3,12.6,11,11
+push_up,RTMPose Lightweight,3.0,4.6,9.7,7.3,6.9,6.3,2.9,4.5,11,11
+push_up,YOLO11x-Pose (GPU),11.5,12.5,21.0,8.6,8.0,12.4,10.3,18.4,11,11
+ohp,MediaPipe Full,3.8,4.6,10.5,4.6,6.1,4.0,2.9,6.7,9,9
+ohp,MediaPipe Heavy,2.6,3.7,7.2,4.1,6.2,3.8,2.5,4.6,9,9
+ohp,RTMPose Lightweight,2.6,2.3,4.9,2.5,8.8,3.0,4.1,2.9,9,9
+ohp,YOLO11x-Pose (GPU),2.5,3.1,6.0,3.1,2.7,2.9,3.6,3.1,9,9
+pull_up_front,MediaPipe Full,4.8,4.6,117.0,4.8,11.4,6.0,7.0,5.2,5,5
+pull_up_front,MediaPipe Heavy,3.6,3.6,23.1,4.4,10.1,4.8,4.4,2.9,5,5
+pull_up_front,RTMPose Lightweight,4.4,3.9,11.4,5.2,4.5,2.4,4.9,6.0,5,5
+pull_up_front,YOLO11x-Pose (GPU),3.8,3.6,9.4,4.4,2.9,4.6,5.4,3.2,5,5
+pull_up_back,MediaPipe Full,8.5,18.2,86.3,14.4,10.5,10.0,7.2,4.8,3,3
+pull_up_back,MediaPipe Heavy,5.0,3.8,11.2,3.5,9.0,3.9,6.1,5.2,3,3
+pull_up_back,RTMPose Lightweight,3.6,3.9,110.3,4.9,5.6,2.7,6.3,2.8,3,3
+pull_up_back,YOLO11x-Pose (GPU),5.6,4.9,12.1,6.7,3.6,5.6,6.9,4.3,3,3
+pull_up_front_wrong,MediaPipe Full,6.0,4.9,16.9,5.2,12.4,5.5,6.7,5.5,1,1
+pull_up_front_wrong,MediaPipe Heavy,4.0,3.4,9.5,4.8,11.4,4.0,4.5,3.3,1,1
+pull_up_front_wrong,RTMPose Lightweight,5.2,5.4,30.0,9.3,6.2,3.9,4.9,6.8,1,1
+pull_up_front_wrong,YOLO11x-Pose (GPU),4.1,3.6,8.0,3.8,4.2,4.6,5.2,3.3,1,1

@@ -1,0 +1,37 @@
+model,nr,od_s,do_s,lokiec_L_max,lokiec_P_max,barki_przechyl,nadgarstki_przechyl,kolano_przed_wycisnieciem,biodra_w_dol_%,uwagi
+MediaPipe Full,1,12.0,17.0,174.2,171.0,-0.8,-2.9,172.9,10.0,wybicie z nog
+MediaPipe Full,2,17.1,19.4,174.5,173.6,-1.4,-2.4,176.3,4.4,ok
+MediaPipe Full,3,19.4,21.5,174.3,173.1,0.2,-2.5,175.3,5.8,ok
+MediaPipe Full,4,21.5,23.6,174.8,176.3,-0.2,-2.3,176.1,4.9,ok
+MediaPipe Full,5,23.7,26.5,175.3,174.0,-1.4,-2.9,161.3,26.9,wybicie z nog
+MediaPipe Full,6,26.6,29.0,177.3,176.7,-0.8,-3.0,175.1,5.0,ok
+MediaPipe Full,7,29.1,32.7,176.1,176.1,-0.0,-2.5,150.1,40.3,wybicie z nog
+MediaPipe Full,8,32.7,37.9,178.2,177.3,-5.2,-8.9,160.2,16.0,"wybicie z nog, wyzej prawy bark, wyzej prawa reka"
+MediaPipe Full,9,37.9,40.1,177.4,178.7,-3.5,-7.9,172.3,6.8,wyzej prawa reka
+MediaPipe Heavy,1,12.0,17.1,160.9,159.1,-0.7,-1.2,172.7,10.8,wybicie z nog
+MediaPipe Heavy,2,17.1,19.4,163.6,169.4,-1.1,-1.7,176.9,4.5,ok
+MediaPipe Heavy,3,19.4,21.5,164.3,165.5,-0.6,-1.6,173.7,1.8,ok
+MediaPipe Heavy,4,21.5,23.6,165.5,172.6,-0.2,-1.1,175.2,5.7,ok
+MediaPipe Heavy,5,23.7,26.5,166.5,167.8,-0.5,-1.0,159.7,28.8,wybicie z nog
+MediaPipe Heavy,6,26.5,29.0,165.5,172.2,-0.0,-1.8,174.4,5.9,ok
+MediaPipe Heavy,7,29.1,32.7,168.1,169.5,-0.6,-0.5,148.5,41.0,wybicie z nog
+MediaPipe Heavy,8,32.8,37.9,163.5,173.7,-3.2,-10.0,159.0,17.1,"wybicie z nog, wyzej prawa reka"
+MediaPipe Heavy,9,37.9,40.1,165.9,173.4,-1.5,-10.2,172.3,6.6,wyzej prawa reka
+RTMPose Lightweight,1,12.0,17.1,161.3,162.0,-1.0,-2.3,171.9,8.6,wybicie z nog
+RTMPose Lightweight,2,17.1,19.4,165.6,169.4,1.0,-2.6,177.8,5.9,ok
+RTMPose Lightweight,3,19.4,21.5,167.2,163.9,1.0,-3.1,175.1,6.4,ok
+RTMPose Lightweight,4,21.5,23.6,169.8,169.0,2.0,-3.8,173.9,6.2,ok
+RTMPose Lightweight,5,23.7,26.5,168.2,167.4,0.0,-2.0,159.0,22.4,wybicie z nog
+RTMPose Lightweight,6,26.6,29.1,168.6,168.9,1.8,-2.1,174.2,7.7,ok
+RTMPose Lightweight,7,29.1,32.7,171.3,169.2,1.0,-2.6,150.9,32.8,wybicie z nog
+RTMPose Lightweight,8,32.8,37.9,163.8,178.6,-1.2,-9.4,159.8,14.8,"wybicie z nog, wyzej prawa reka"
+RTMPose Lightweight,9,37.9,40.2,167.6,179.1,-1.1,-9.3,171.1,8.5,"wybicie z nog, wyzej prawa reka"
+YOLO11x-Pose (GPU),1,12.0,17.1,160.3,154.1,2.2,0.9,172.3,14.7,wybicie z nog
+YOLO11x-Pose (GPU),2,17.1,19.4,164.3,160.3,2.4,0.5,176.7,10.4,wybicie z nog
+YOLO11x-Pose (GPU),3,19.5,21.5,163.9,159.6,3.1,1.6,176.0,10.3,wybicie z nog
+YOLO11x-Pose (GPU),4,21.5,23.7,162.7,162.3,3.1,0.9,174.8,10.6,wybicie z nog
+YOLO11x-Pose (GPU),5,23.7,26.5,164.4,160.2,2.3,-0.6,154.8,32.2,wybicie z nog
+YOLO11x-Pose (GPU),6,26.6,29.1,163.1,159.6,2.1,-0.5,174.5,11.8,wybicie z nog
+YOLO11x-Pose (GPU),7,29.1,32.8,163.9,162.0,2.5,1.3,144.0,47.1,wybicie z nog
+YOLO11x-Pose (GPU),8,32.8,37.9,158.3,164.3,-2.8,-11.6,160.3,19.9,"wybicie z nog, wyzej prawa reka"
+YOLO11x-Pose (GPU),9,37.9,40.1,159.5,164.0,-0.8,-11.7,171.0,10.6,"wybicie z nog, wyzej prawa reka"
